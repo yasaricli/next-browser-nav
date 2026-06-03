@@ -1,3 +1,5 @@
+![next-browser-nav](./screen.png)
+
 # next-browser-nav
 
 Mobile browser navigation bar (back · reload · forward) for Next.js — fixed at the bottom, visible on mobile only.
