@@ -1,0 +1,27 @@
+{
+  "name": "next-browser-nav",
+  "version": "0.1.0",
+  "description": "Mobile browser navigation bar (back · reload · forward) for Next.js — fixed bottom, mobile only.",
+  "keywords": [
+    "next.js",
+    "navigation",
+    "webview",
+    "mobile",
+    "browser-nav",
+    "react"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./styles": "./styles/index.scss"
+  },
+  "files": [
+    "src",
+    "styles"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
